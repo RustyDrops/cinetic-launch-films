@@ -123,6 +123,21 @@ Rusty, watching v2: "This is amazing." Both rounds' lessons are baked in below.
   tools stated correctly (Ember 1.1 + cinetic/Remotion + the product's real
   assets + ffmpeg QA). Wait for Rusty's approval of the exact version.
 
+## When the agent run dies near the end (Starfall test 2, 2026-12-11)
+- A run can end with the harness saying "done" while its summary is an
+  API error (Google 429 RESOURCE_EXHAUSTED at step 57 of 58). Always
+  read the summary, not just the status: an error summary means the run
+  failed wherever it stopped, even with the project 95% built.
+- If the composition, sound design and credits are complete in the
+  project and only the master render is missing, the render is a
+  mechanical step: Ann can run `frames.mjs final` detached herself
+  (with the copy-on-success wrapper) and QA the result. State plainly
+  in the delivery that the render was completed this way; the design
+  is still the agent's.
+- frames.mjs sheet can hang in some environments; the direct Remotion
+  CLI (bundle + renderStill per frame, one bundle for all stills) is
+  the proven workaround for sheets.
+
 ## Pitfalls (all hit on the proof build)
 - Stale renders that look like progress (see rule 5). Fresh filenames for
   every proof render; an overwritten path also shows the user the cached
