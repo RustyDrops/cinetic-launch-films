@@ -10,6 +10,12 @@ under **motion design**.
 
 ## What is here
 
+- `PROMPT.md` — the copy-paste prompt: give an agent your product assets
+  and this prompt, and it makes your trailer.
+- `TOOLS.md` — the full tools manifest for the worked example: every
+  tool, library and service used, what it did, its version or install
+  route, and its licence, plus the measured QA numbers.
+- `qa/` — the QA record and the 36-frame sheet for the example film.
 - `skill/SKILL.md` — the `cinetic-launch-film` skill: the full workflow,
   lane discipline, detached-render rule, stale-pipeline proof, hero
   visibility gate, text safe-zone rule, and QA gates, written from the

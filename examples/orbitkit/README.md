@@ -9,10 +9,12 @@ screens are the film's product shots: nothing in the film is invented UI.
   fetched from cinetic's catalogues. The music is licensed catalogue music,
   not an original synth track.
 - `poster-v2-snow.png` — the snow beat, from v2.
-- The film: v2 (37s, 1920x1080, sound) passed QA on 2026-12-11. A fix round
-  for caption text overlapping the gadget face on the left side was then
-  ordered by the owner; the FIXED version is the example film here, added
-  as `orbitkit-launch-film.mp4` once it passes the same QA gate.
+- `orbitkit-launch-film.mp4` — the film itself: the fixed version (v3,
+  37s, 1920x1080, sound). v2 passed QA on 2026-12-11; the owner then
+  caught caption text overlapping the gadget face on the left side, the
+  fix moved every caption clear of the UI, and v3 passed the same QA
+  gate (see `../../qa/`) and was approved as the final trailer on
+  2026-12-11.
 
 Build history, honestly: round 1 rendered 37 seconds of type with the
 product missing in every frame (a stale render pipeline) and was killed
